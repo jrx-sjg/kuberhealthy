@@ -3,6 +3,38 @@ entries:
   kuberhealthy:
   - apiVersion: v2
     appVersion: v2.7.1
+    created: "2022-10-15T04:30:00.178559875Z"
+    description: An operator for synthetic test and monitoring. Works great with Prometheus.
+    digest: 7af71ab6331bf6aa3526335793cedec8e9b9762997b80c5974c118829a1e3859
+    home: https://kuberhealthy.github.io/kuberhealthy/
+    icon: https://raw.githubusercontent.com/kuberhealthy/kuberhealthy/master/images/logo-square.png
+    keywords:
+    - kuberhealthy
+    - kubernetes
+    - operator
+    - monitoring
+    - synthetic
+    - testing
+    - comcast
+    - health
+    - prometheus
+    maintainers:
+    - email: ericgreer@gmail.com
+      name: integrii
+    - email: jonathan_phan@comcast.com
+      name: jonnydawg
+    - email: joshulyne_park@comcast.com
+      name: joshulyne
+    name: kuberhealthy
+    sources:
+    - https://github.com/kuberhealthy/kuberhealthy
+    - https://github.com/kuberhealthy/kuberhealthy/tree/master/deploy/helm/kuberhealthy
+    type: application
+    urls:
+    - https://kuberhealthy.github.io/kuberhealthy/helm-repos/archives/kuberhealthy-88.tgz
+    version: "88"
+  - apiVersion: v2
+    appVersion: v2.7.1
     created: "2022-06-13T01:17:56.907844305Z"
     description: An operator for synthetic test and monitoring. Works great with Prometheus.
     digest: 86ff19c543473bc1d01e19dea15e8ac506eeb3eca761632a4bfc2cb9bb285c95
@@ -897,4 +929,4 @@ entries:
     urls:
     - https://kuberhealthy.github.io/kuberhealthy/helm-repos/archives/kuberhealthy-2.1.0.tgz
     version: 2.1.0
-generated: "2022-06-13T01:17:56.901194093Z"
+generated: "2022-10-15T04:30:00.170998832Z"
